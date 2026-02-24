@@ -1,1 +1,1 @@
-# Travail_M-thodes_quantitatives_pour_la_gestion
+# Travail_Methodes_quantitatives_pour_la_gestion
